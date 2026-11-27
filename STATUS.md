@@ -2,16 +2,16 @@
 
 ## What was built
 
-A beginner manual for electricians, plumbers, and HVAC technicians who want to use free AI tools for job estimates, code lookups, and client messages. Plain English, step by step, with printable worksheets. Education only.
+A beginner manual for electricians, plumbers, and HVAC technicians who want to use free AI tools for job estimates, code lookups, and client messages. Plain English, step by step, with printable worksheets. Education only. Credit Asdale Dynamics, LLC.
 
 Files:
 - `idea.md` — idea record with VERDICT: BUILD
-- `README.md` — overview, Usage section with copy-paste commands, credit
+- `README.md` — overview, warm polished tone, Usage section with copy-paste commands, credit to Asdale Dynamics, LLC
 - `LICENSE` — MIT License, Copyright (c) 2026 Asdale Dynamics, LLC
 - `docs/ai-for-estimates.md` — estimate-writing guide (1118 words)
 - `docs/code-lookups.md` — code lookup guide (1048 words)
 - `docs/client-messages.md` — client message guide (1030 words)
-- Total docs word count: 3196 words (3 docs)
+- Total docs word count: 3196 words (3 docs, exceeds 3000-word minimum)
 - `site/index.html` — landing page linking to all guides and the worksheet
 - `site/estimates.html` — HTML version of the estimates guide
 - `site/codes.html` — HTML version of the code lookups guide
@@ -23,13 +23,24 @@ Files:
 
 ## How to run
 
-Open the site in any browser (no installation):
+Open the site in any browser, no installation required:
 
 ```
 open site/index.html
 ```
 
-Or double-click `site/index.html` in your file explorer. Read any guide, then print from your browser (Ctrl+P or Cmd+P).
+Or double-click `site/index.html` in your file explorer.
+
+Read the guides:
+
+```
+site/estimates.html
+site/codes.html
+site/messages.html
+site/worksheet.html
+```
+
+Print any guide or worksheet from your browser's print menu (Ctrl+P / Cmd+P).
 
 Run the offline link test:
 
@@ -44,6 +55,9 @@ node --test tests/links.test.js
 - All pages include working local navigation links, print-friendly styles, education-only disclaimers, and credit to Asdale Dynamics, LLC.
 - `LICENSE` copyright line is exactly: Copyright (c) 2026 Asdale Dynamics, LLC
 - `README.md` includes a Usage section with copy-paste commands.
+- No stubs, TODOs, or placeholder content found (grep for TODO/FIXME/placeholder/stub returned no matches).
+- No `.github/workflows` files present.
+- No secrets, API keys, or personal data in files.
 
 ## Known gaps
 
